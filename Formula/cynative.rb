@@ -1,7 +1,7 @@
 class Cynative < Formula
   desc "Agentic security research across your code, cloud, and runtime (read-only)"
   homepage "https://github.com/cynative/cynative"
-  version "1.15.2"
+  version "1.16.0"
   license "Apache-2.0"
 
   on_macos do
@@ -13,24 +13,24 @@ class Cynative < Formula
 
     on_arm do
       url "https://github.com/cynative/cynative/releases/download/v#{version}/cynative_Darwin_arm64.tar.gz"
-      sha256 "8824de3e7eaacee67a1ada1c69e7f72909f0aad00ff6a9024afa3cddf74f07d5"
+      sha256 "d38d1c79efd70a633adb9b7d2dcc9729599133f14c2f20f5c382edaf75adcb95"
     end
 
     on_intel do
       url "https://github.com/cynative/cynative/releases/download/v#{version}/cynative_Darwin_x86_64.tar.gz"
-      sha256 "e1e5db9c46d194ce03fc7c526d31afd71aa5c175e0384f31f825cb1fa652c5ca"
+      sha256 "3ca76b6f2c1a1cf4d2672e1b45cf79470370724285ce120344d5f712a539e8a2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/cynative/cynative/releases/download/v#{version}/cynative_Linux_arm64.tar.gz"
-      sha256 "0badcda67ccbbd5190510e65329e4e5ee7b91f8c48551b1a1275ca33db70d859"
+      sha256 "d97dbc0c924c91ee5c9a2feffa1405d3c5ebaf0bb3d95a59a67192073a8738b3"
     end
 
     on_intel do
       url "https://github.com/cynative/cynative/releases/download/v#{version}/cynative_Linux_x86_64.tar.gz"
-      sha256 "bb88c40a212ebc44320244e3658d23fde837c48a51a8c547c766a8ccfe2aa14d"
+      sha256 "0efc83c44bd994af6354ca0cfe98717e5910fa85add0505588713c818598849d"
     end
   end
 
